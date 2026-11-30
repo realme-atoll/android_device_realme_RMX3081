@@ -8,6 +8,7 @@ PRODUCT_MAKEFILES := \
     $(LOCAL_DIR)/lineage_RMX3081.mk \
     $(LOCAL_DIR)/evolution_RMX3081.mk \
     $(LOCAL_DIR)/crdroid_RMX3081.mk \
+    $(LOCAL_DIR)/lunaris_RMX3081.mk \
     $(LOCAL_DIR)/custom_RMX3081.mk \
     $(LOCAL_DIR)/derp_RMX3081.mk \
     $(LOCAL_DIR)/aospa_RMX3081.mk
@@ -22,6 +23,9 @@ COMMON_LUNCH_CHOICES := \
     crdroid_RMX3081-user \
     crdroid_RMX3081-userdebug \
     crdroid_RMX3081-eng \
+    lunaris_RMX3081-user \
+    lunaris_RMX3081-userdebug \
+    lunaris_RMX3081-eng \
     custom_RMX3081-user \
     custom_RMX3081-userdebug \
     custom_RMX3081-eng \
