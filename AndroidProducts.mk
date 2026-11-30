@@ -5,9 +5,29 @@
 #
 
 PRODUCT_MAKEFILES := \
-    $(LOCAL_DIR)/aosp_RMX3081.mk
+    $(LOCAL_DIR)/lineage_RMX3081.mk \
+    $(LOCAL_DIR)/evolution_RMX3081.mk \
+    $(LOCAL_DIR)/crdroid_RMX3081.mk \
+    $(LOCAL_DIR)/custom_RMX3081.mk \
+    $(LOCAL_DIR)/derp_RMX3081.mk \
+    $(LOCAL_DIR)/aospa_RMX3081.mk
 
 COMMON_LUNCH_CHOICES := \
-    aosp_RMX3081-user \
-    aosp_RMX3081-userdebug \
-    aosp_RMX3081-eng
+    lineage_RMX3081-user \
+    lineage_RMX3081-userdebug \
+    lineage_RMX3081-eng \
+    evolution_RMX3081-user \
+    evolution_RMX3081-userdebug \
+    evolution_RMX3081-eng \
+    crdroid_RMX3081-user \
+    crdroid_RMX3081-userdebug \
+    crdroid_RMX3081-eng \
+    custom_RMX3081-user \
+    custom_RMX3081-userdebug \
+    custom_RMX3081-eng \
+    derp_RMX3081-user \
+    derp_RMX3081-userdebug \
+    derp_RMX3081-eng \
+    aospa_RMX3081-user \
+    aospa_RMX3081-userdebug \
+    aospa_RMX3081-eng

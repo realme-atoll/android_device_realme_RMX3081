@@ -10,8 +10,10 @@ $(call inherit-product, device/realme/RMX3081/device.mk)
 # Inherit from those products. Most specific first.
 $(call inherit-product, $(SRC_TARGET_DIR)/product/non_ab_device.mk)
 
+$(call inherit-product, vendor/custom/config/common_full_phone.mk)
+
 # Device identifier
-PRODUCT_NAME := aosp_RMX3081
+PRODUCT_NAME := custom_RMX3081
 PRODUCT_DEVICE := RMX3081
 PRODUCT_BRAND := realme
 PRODUCT_MODEL := realme 8 Pro
@@ -29,3 +31,11 @@ PRODUCT_BUILD_PROP_OVERRIDES += \
     DeviceProduct=RMX3081 \
     SystemDevice=RMX3081 \
     SystemName=RMX3081
+
+# PixelOS
+ifeq ($(strip $(CUSTOM_BUILD)),)
+    CUSTOM_BUILD := RMX3081
+endif
+
+# ROM-specific resource overlays.
+DEVICE_PACKAGE_OVERLAYS += device/realme/RMX3081/overlay-pixelos
