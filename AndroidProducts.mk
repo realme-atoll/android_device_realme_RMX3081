@@ -5,9 +5,9 @@
 #
 
 PRODUCT_MAKEFILES := \
-    $(LOCAL_DIR)/aosp_RMX3081.mk
+    $(LOCAL_DIR)/custom_RMX3081.mk
 
 COMMON_LUNCH_CHOICES := \
-    aosp_RMX3081-user \
-    aosp_RMX3081-userdebug \
-    aosp_RMX3081-eng
+    custom_RMX3081-user \
+    custom_RMX3081-userdebug \
+    custom_RMX3081-eng
