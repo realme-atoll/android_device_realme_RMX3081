@@ -18,3 +18,4 @@ TARGET_OTA_ASSERT_DEVICE := RMX3081
 # Properties
 TARGET_SYSTEM_PROP += $(DEVICE_PATH)/system.prop
 TARGET_VENDOR_PROP += $(DEVICE_PATH)/vendor.prop
+TARGET_PRODUCT_PROP += $(DEVICE_PATH)/configs/lunaris.prop

@@ -10,8 +10,10 @@ $(call inherit-product, device/realme/RMX3081/device.mk)
 # Inherit from those products. Most specific first.
 $(call inherit-product, $(SRC_TARGET_DIR)/product/non_ab_device.mk)
 
+$(call inherit-product, vendor/lineage/config/common_full_phone.mk)
+
 # Device identifier
-PRODUCT_NAME := aosp_RMX3081
+PRODUCT_NAME := lineage_RMX3081
 PRODUCT_DEVICE := RMX3081
 PRODUCT_BRAND := realme
 PRODUCT_MODEL := realme 8 Pro
@@ -29,3 +31,9 @@ PRODUCT_BUILD_PROP_OVERRIDES += \
     DeviceProduct=RMX3081 \
     SystemDevice=RMX3081 \
     SystemName=RMX3081
+
+# Lunaris AOSP
+TARGET_ENABLE_FP_OVERRIDE := false
+TARGET_CUSTOM_UDFPS := true
+WITH_GMS := true
+TARGET_SUPPORTED_REFRESH_RATES := 60
