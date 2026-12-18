@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!--
+         RMX3081 logical cameras (CameraHWConfiguration.config, NumOfLogicalCamera = 7):
+           0: 108MP Main (S5KHM2S)
+           1: 16MP Front (IMX471)
+           2: 8MP Ultrawide (HI846)
+           3: 2MP Mono/Depth (GC02M1B)
+           4: 2MP Macro (GC02M1)
+           5: Rear Main+UW RTB composite (S5KHM2S + HI846)
+           6: Rear Main+Mono RTB composite (S5KHM2S + GC02M1B)
+         Ignore mono depth (3) and composite RTB cameras (5, 6).
+    -->
+    <string-array name="config_ignoredAuxCameraIds">
+        <item>3</item>
+        <item>5</item>
+        <item>6</item>
+    </string-array>
+</resources>
